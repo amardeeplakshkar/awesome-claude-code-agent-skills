@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,13 +13,13 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 22 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 23 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
-- Official and Discovery - 2 skills from Anthropic and Vercel to start and to find more
+- Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
 - Planning and Coding Workflow - 7 skills that make agents plan, write less code and review their work
 - Design and Frontend - 6 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 5 skills for research, codebase maps, memory and clean prose
@@ -33,6 +33,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | --- | --- |
 | [Anthropic Skills](https://github.com/anthropics/skills) | Anthropic official Agent Skills repo with example, document and development skills plus the spec and a starter template |
 | [Find Skills](https://github.com/vercel-labs/skills) | Vercel Labs skill that searches the skills directory, checks installs and source, and installs only skills you approve |
+| [Skillland](https://skillland.io/) | Scores agent skills with open checks before you install them, with free validate and fix skills 
 
 ---
 
