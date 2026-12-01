@@ -13,14 +13,14 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 23 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 24 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 7 skills that make agents plan, write less code and review their work
+- Planning and Coding Workflow - 8 skills that make agents plan, write less code and review their work
 - Design and Frontend - 6 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 5 skills for research, codebase maps, memory and clean prose
 - Video and Security - 2 skills for programmatic video and authorised bug hunting
