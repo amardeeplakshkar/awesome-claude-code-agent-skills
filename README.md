@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -48,6 +48,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Caveman](https://github.com/JuliusBrussee/caveman) | Shortens agent replies to plain, terse sentences to cut output tokens while keeping code and errors exact |
 | [ECC](https://github.com/affaan-m/ECC) | Engineering system for coding agents with hundreds of skills, agents, hooks, memory and security scanning |
 | [PRism](https://github.com/sujairibrahim/prism) | Claude Code skill that turns a pull request into a visual map with a risk score and review path |
+ | [code-slowmo](https://github.com/precious112/code-slowmo) | Understand code by watching it run in slow motion - system maps, step-by-step timelines and line-by-line code runs |
 
 ---
 
