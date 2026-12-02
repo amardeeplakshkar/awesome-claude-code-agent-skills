@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -74,6 +74,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Gives Claude Code persistent memory across sessions by recording and summarising past work locally |
 | [Humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding text so it reads like a person wrote it, without changing the facts |
 | [gutcheck](https://github.com/jain-eshan/gutcheck) | Market-research skill for Claude Code that plans a study, pulls live signals from the web and returns a verdict with evidence - free and open source |
+| [OpenAEO](https://github.com/wespreadjam/openaeo) | Free MIT skill that audits whether AI assistants recommend your product and returns a ranked fix list |
 
 ---
 
