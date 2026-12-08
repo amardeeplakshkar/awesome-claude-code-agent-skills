@@ -51,6 +51,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
  | [code-slowmo](https://github.com/precious112/code-slowmo) | Understand code by watching it run in slow motion - system maps, step-by-step timelines and line-by-line code runs |
 | [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Port the slowest functions of an app to Rust and verify each port on recorded calls |
 | [icm-architect](https://github.com/RinDig/icm-architect) | MIT agent skill that designs a process or folder into an ICM workspace where folder structure acts as agent architecture |
+| [IMBA Wallet Agent Skill](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`) and Agent Skill (`skills/imba-agent/SKILL.md`) for keyless Docs MCP & Ed25519 prepaid virtual Visa/MC cards, 150+ country eSIMs, and 20,000+ gift cards (zero crypto-withdrawal endpoints) |
 
 ---
 
