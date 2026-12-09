@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-28-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 27 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 28 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -23,7 +23,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - Planning and Coding Workflow - 10 skills that make agents plan, write less code and review their work
 - Design and Frontend - 6 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 6 skills for research, codebase maps, memory and clean prose
-- Video and Security - 2 skills for programmatic video and authorised bug hunting
+- Video and Security - 3 skills for programmatic video and authorised bug hunting
 
 ---
 
@@ -86,6 +86,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | --- | --- |
 | [Remotion Skills](https://github.com/remotion-dev/skills) | Official Remotion skills for building, captioning and rendering programmatic videos in React |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude Code skill bundle for authorised bug hunting and external red-team work across 24 vulnerability classes |
+| [ponytail-sec](https://github.com/andypitcher/ponytail-sec) | MIT security review skills for Claude Code, Cursor, Codex, Gemini and Copilot that hunt the smallest change that breaks an attack chain, with diff review, full audit and triage commands |
 
 ---
 
