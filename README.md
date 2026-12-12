@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,14 +13,14 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 30 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 31 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 11 skills that make agents plan, write less code and review their work
+- Planning and Coding Workflow - 12 skills that make agents plan, write less code and review their work
 - Design and Frontend - 6 skills for interfaces that look designed, not generated
 - Research, Memory and Writing - 6 skills for research, codebase maps, memory and clean prose
 - Video and Security - 4 skills for programmatic video and authorised bug hunting
@@ -52,6 +52,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Port the slowest functions of an app to Rust and verify each port on recorded calls |
 | [icm-architect](https://github.com/RinDig/icm-architect) | MIT agent skill that designs a process or folder into an ICM workspace where folder structure acts as agent architecture |
 | [dedene/skills](https://github.com/dedene/skills) | Skill pack for designers, builders and engineers: plan interviews, architect loops, codebase untangling, smooth shadows and transcript research, installable in Claude Code, Codex and Cursor |
+| [nathanonn/agent-skills](https://github.com/nathanonn/agent-skills) | 16 skills and 2 Claude Code plugins for planning, orchestration, handoffs, WordPress, design systems and testing, installable in Claude Code, Codex and Cursor |
 
 ---
 
