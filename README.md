@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 50 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 51 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-50-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-51-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 50 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 51 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -22,7 +22,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
 - Planning and Coding Workflow - 19 skills that make agents plan, write less code and review their work
 - Design and Frontend - 11 skills for interfaces that look designed, not generated
-- Research, Memory and Writing - 10 skills for research, codebase maps, memory and clean prose
+- Research, Memory and Writing - 11 skills for research, codebase maps, memory and clean prose
 - Video and Security - 7 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
 
@@ -96,6 +96,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 clinical and nutrition SKILL.md agent skills (medical Q&A, lab-result interpretation, WHO Asia-Pacific BMI/TDEE and GLP-1 nutrition, maternal/family wellness, 8-language SEA health) backed by a zero-auth Remote MCP server - CC-BY-4.0 |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Free MIT library of 177 validated agent skills that turn Claude Code, Codex or Cursor into an AI scientist, covering biology, chemistry, medicine, drug discovery and data analysis |
 | [boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) | Free MIT pack of 32 marketing skills for your AI agent - research, positioning, copy, pages, SEO, AI search, ads and email |
+| [Agent Skills En](https://github.com/alapha888/agent-skills-en) | Free MIT pack of five plain SKILL.md skills - tech writing proofread, git commit messages, meeting notes, code review checklist and a deep research framework - no scripts, accounts or keys |
 
 ---
 
