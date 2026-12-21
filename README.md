@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 51 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 53 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-51-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-53-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,15 +13,16 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 51 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 53 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 19 skills that make agents plan, write less code and review their work
+- Planning and Coding Workflow - 20 skills that make agents plan, write less code and review their work
 - Design and Frontend - 11 skills for interfaces that look designed, not generated
+- Game Development - 1 skill that turns coding agents into a game studio
 - Research, Memory and Writing - 11 skills for research, codebase maps, memory and clean prose
 - Video and Security - 7 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
@@ -61,6 +62,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [skill-distill](https://github.com/sybil-solutions/skill-distill) | Distills a good Claude Code or Codex session into a skill an open-weight model can follow |
 | [milad-ahmd/agent-skills](https://github.com/milad-ahmd/agent-skills) | Free MIT pack of 99 tested agent skills for Claude Code, Cursor, Codex and Cline that review PRs, find dead code and leaked secrets, and audit packages, with 2,376 unit tests and one-line install |
 | [antialgorithm](https://github.com/mankidev/antialgorithm) | MIT agent skill that steers the model away from its first, most average pick in creative work - names, ideas, posters and UI |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | MIT planning skill that saves goals, corrections and test results in Markdown files so the agent resumes after a context reset |
 ---
 
 ## Design and Frontend
@@ -79,6 +81,11 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Archify](https://github.com/tt-a1i/archify) | Free Apache-2.0 skill that turns an idea, plan or codebase into an interactive diagram or one-page answer for Claude Code, Codex and Cursor |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Free MIT skill that finds and fixes AI-looking UI and UX in mobile apps, web apps and websites for Claude Code, Codex and Cursor |
 | [world-taste](https://github.com/StarKnightt/world-taste) | MIT skill that gives Claude Code, Codex and Cursor art direction, real reference photos and a browser check for three.js and WebGPU 3D worlds |
+---
+## Game Development
+|Skill|What it does|
+| --- | --- |
+| [opengame](https://github.com/nexu-io/opengame) | Apache-2.0 Super Game Agent that turns Claude Code, Codex and 20-plus coding agents into a Unity and Unreal style game studio with 100-plus games to remix |
 
 ---
 
