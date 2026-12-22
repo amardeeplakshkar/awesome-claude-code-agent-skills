@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 53 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 56 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-53-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-56-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,17 +13,17 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 53 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 56 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 20 skills that make agents plan, write less code and review their work
-- Design and Frontend - 11 skills for interfaces that look designed, not generated
+- Planning and Coding Workflow - 21 skills that make agents plan, write less code and review their work
+- Design and Frontend - 12 skills for interfaces that look designed, not generated
 - Game Development - 1 skill that turns coding agents into a game studio
-- Research, Memory and Writing - 11 skills for research, codebase maps, memory and clean prose
+- Research, Memory and Writing - 12 skills for research, codebase maps, memory and clean prose
 - Video and Security - 7 skills for programmatic video and authorised bug hunting
 - Related Lists - 10 related awesome lists
 
@@ -63,6 +63,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [milad-ahmd/agent-skills](https://github.com/milad-ahmd/agent-skills) | Free MIT pack of 99 tested agent skills for Claude Code, Cursor, Codex and Cline that review PRs, find dead code and leaked secrets, and audit packages, with 2,376 unit tests and one-line install |
 | [antialgorithm](https://github.com/mankidev/antialgorithm) | MIT agent skill that steers the model away from its first, most average pick in creative work - names, ideas, posters and UI |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | MIT planning skill that saves goals, corrections and test results in Markdown files so the agent resumes after a context reset |
+| [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) | Official plugin for Claude Code, Codex and Cursor with compound engineering workflows, agents and memory for long coding sessions |
 ---
 
 ## Design and Frontend
@@ -81,6 +82,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Archify](https://github.com/tt-a1i/archify) | Free Apache-2.0 skill that turns an idea, plan or codebase into an interactive diagram or one-page answer for Claude Code, Codex and Cursor |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Free MIT skill that finds and fixes AI-looking UI and UX in mobile apps, web apps and websites for Claude Code, Codex and Cursor |
 | [world-taste](https://github.com/StarKnightt/world-taste) | MIT skill that gives Claude Code, Codex and Cursor art direction, real reference photos and a browser check for three.js and WebGPU 3D worlds |
+| [teardown](https://github.com/elvarofficial/teardown) | Free MIT skill that turns any machine into an interactive 3D simulator you can take apart in one offline HTML page, with live panels and a recorded tour |
 ---
 ## Game Development
 |Skill|What it does|
@@ -104,6 +106,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Free MIT library of 177 validated agent skills that turn Claude Code, Codex or Cursor into an AI scientist, covering biology, chemistry, medicine, drug discovery and data analysis |
 | [boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) | Free MIT pack of 32 marketing skills for your AI agent - research, positioning, copy, pages, SEO, AI search, ads and email |
 | [Agent Skills En](https://github.com/alapha888/agent-skills-en) | Free MIT pack of five plain SKILL.md skills - tech writing proofread, git commit messages, meeting notes, code review checklist and a deep research framework - no scripts, accounts or keys |
+| [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Skill that turns Obsidian into a self-organising AI second brain, with Claude Code reading, linking and filing any source you drop in |
 
 ---
 
