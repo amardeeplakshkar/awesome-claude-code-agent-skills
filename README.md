@@ -19,13 +19,13 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 
 ## Contents
 
-- Official and Discovery - 3 skills from Anthropic and Vercel to start and to find more
-- Planning and Coding Workflow - 21 skills that make agents plan, write less code and review their work
-- Design and Frontend - 12 skills for interfaces that look designed, not generated
-- Game Development - 1 skill that turns coding agents into a game studio
-- Research, Memory and Writing - 12 skills for research, codebase maps, memory and clean prose
-- Video and Security - 7 skills for programmatic video and authorised bug hunting
-- Related Lists - 10 related awesome lists
+- [Official and Discovery](#official-and-discovery) - 3 skills from Anthropic and Vercel to start and to find more
+- [Planning and Coding Workflow](#planning-and-coding-workflow) - 21 skills that make agents plan, write less code and review their work
+- [Design and Frontend](#design-and-frontend) - 12 skills for interfaces that look designed, not generated
+- [Game Development](#game-development) - 1 skill that turns coding agents into a game studio
+- [Research, Memory and Writing](#research-memory-and-writing) - 12 skills for research, codebase maps, memory and clean prose
+- [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
+- [Related Lists](#related-lists) - 10 related awesome lists
 
 ---
 
@@ -54,9 +54,9 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Port the slowest functions of an app to Rust and verify each port on recorded calls |
 | [icm-architect](https://github.com/RinDig/icm-architect) | MIT agent skill that designs a process or folder into an ICM workspace where folder structure acts as agent architecture |
 | [dedene/skills](https://github.com/dedene/skills) | Skill pack for designers, builders and engineers: plan interviews, architect loops, codebase untangling, smooth shadows and transcript research, installable in Claude Code, Codex and Cursor |
-| [nathanonn/agent-skills](https://github.com/nathanonn/agent-skills) | 16 skills and 2 Claude Code plugins for planning, orchestration, handoffs, WordPress, design systems and testing, installable in Claude Code, Codex and 
+| [nathanonn/agent-skills](https://github.com/nathanonn/agent-skills) | 16 skills and 2 Claude Code plugins for planning, orchestration, handoffs, WordPress, design systems and testing, installable in Claude Code, Codex and Cursor |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 26 MIT skills for the full dev lifecycle - spec, plan, build, test, review and ship - for Claude Code, Codex, Cursor and more |
-| [gstack](https://github.com/garrytan/gstack) | Free MIT skill pack for Claude Code and Codex that reviews diffs, tests in a real browser, guards destructive commands and opens evidence-carrying PRs |Cursor |
+| [gstack](https://github.com/garrytan/gstack) | Free MIT skill pack for Claude Code and Codex that reviews diffs, tests in a real browser, guards destructive commands and opens evidence-carrying PRs |
 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Splits work into blocks and formally checks each one, turning prompts into verified production-ready code |
 | [rederive](https://github.com/EricJujianZou/rederive) | Quizzes you until you can explain AI-written code, in an interview or at work |
 | [skill-distill](https://github.com/sybil-solutions/skill-distill) | Distills a good Claude Code or Codex session into a skill an open-weight model can follow |
@@ -85,7 +85,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [teardown](https://github.com/elvarofficial/teardown) | Free MIT skill that turns any machine into an interactive 3D simulator you can take apart in one offline HTML page, with live panels and a recorded tour |
 ---
 ## Game Development
-|Skill|What it does|
+| Skill | What it does |
 | --- | --- |
 | [opengame](https://github.com/nexu-io/opengame) | Apache-2.0 Super Game Agent that turns Claude Code, Codex and 20-plus coding agents into a Unity and Unreal style game studio with 100-plus games to remix |
 
@@ -119,7 +119,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [ponytail-sec](https://github.com/andypitcher/ponytail-sec) | MIT security review skills for Claude Code, Cursor, Codex, Gemini and Copilot that hunt the smallest change that breaks an attack chain, with diff review, full audit and triage commands |
 | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | Free MIT skill that turns Claude Code, Codex or OpenCode into a security auditor with independently verified findings |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | Free Apache-2.0 skill and CLI that reverse-engineers any video shot by shot, filmed, AI-generated or coded, and writes a remake plan for Claude Code and Codex |
-| [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates viral YouTube explainer styles in pure Three.js and Canvas code with no AI video cost, for Claude Code, Codex, Antigravity and Cursor | |
+| [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates viral YouTube explainer styles in pure Three.js and Canvas code with no AI video cost, for Claude Code, Codex, Antigravity and Cursor |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally |
 
 ---
