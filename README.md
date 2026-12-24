@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 60 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 61 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-60-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-61-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 60 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 61 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -111,6 +111,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Skill that turns Obsidian into a self-organising AI second brain, with Claude Code reading, linking and filing any source you drop in |
 | [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Free MIT Markdown-only skills for autonomous ML research, with cross-model review and experiment tracking |
 | [prompt-master](https://github.com/nidhinjs/prompt-master) | Free MIT Claude skill that writes accurate prompts for any AI tool, with full context and no wasted tokens |
+| [Tenderline.uk UK Public Procurement](https://github.com/vividanalyticsuk/tenderline-ai-integrations) | MIT pack of 4 UK public procurement SKILL.md skills (find tenders, bid/no-bid qualification, buyer research, win analysis) backed by the read-only Tenderline.uk remote MCP server (OAuth 2.1, [guide](https://tenderline.uk/ai-assistant)) |
 
 ---
 
