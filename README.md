@@ -23,7 +23,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - [Planning and Coding Workflow](#planning-and-coding-workflow) - 23 skills that make agents plan, write less code and review their work
 - [Design and Frontend](#design-and-frontend) - 12 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 1 skill that turns coding agents into a game studio
-- [Research, Memory and Writing](#research-memory-and-writing) - 14 skills for research, codebase maps, memory and clean prose
+- [Research, Memory and Writing](#research-memory-and-writing) - 15s kills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
 
