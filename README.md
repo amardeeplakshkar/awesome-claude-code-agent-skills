@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 61 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 64 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-61-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-64-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 61 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 64 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
@@ -21,9 +21,9 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 
 - [Official and Discovery](#official-and-discovery) - 3 skills from Anthropic and Vercel to start and to find more
 - [Planning and Coding Workflow](#planning-and-coding-workflow) - 23 skills that make agents plan, write less code and review their work
-- [Design and Frontend](#design-and-frontend) - 12 skills for interfaces that look designed, not generated
+- [Design and Frontend](#design-and-frontend) - 15 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 1 skill that turns coding agents into a game studio
-- [Research, Memory and Writing](#research-memory-and-writing) - 15 skills for research, codebase maps, memory and clean prose
+- [Research, Memory and Writing](#research-memory-and-writing) - 16 skills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
 
@@ -85,6 +85,8 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Free MIT skill that finds and fixes AI-looking UI and UX in mobile apps, web apps and websites for Claude Code, Codex and Cursor |
 | [world-taste](https://github.com/StarKnightt/world-taste) | MIT skill that gives Claude Code, Codex and Cursor art direction, real reference photos and a browser check for three.js and WebGPU 3D worlds |
 | [teardown](https://github.com/elvarofficial/teardown) | Free MIT skill that turns any machine into an interactive 3D simulator you can take apart in one offline HTML page, with live panels and a recorded tour |
+| [Walk-In Skill](https://github.com/Motionsites-AI/walk-in-skill) | Free MIT skill that builds scroll-driven walk-in websites for shops, cafes, gyms and showrooms, with six open-source example sites |
+| [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) | Free skill that builds scroll-film landing pages with parallax and self-drawing paths from real shipped builds, with 12 free builds |
 ---
 ## Game Development
 | Skill | What it does |
@@ -112,6 +114,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | Free MIT Markdown-only skills for autonomous ML research, with cross-model review and experiment tracking |
 | [prompt-master](https://github.com/nidhinjs/prompt-master) | Free MIT Claude skill that writes accurate prompts for any AI tool, with full context and no wasted tokens |
 | [Tenderline.uk UK Public Procurement](https://github.com/vividanalyticsuk/tenderline-ai-integrations) | MIT pack of 4 UK public procurement SKILL.md skills (find tenders, bid/no-bid qualification, buyer research, win analysis) backed by the read-only Tenderline.uk remote MCP server (OAuth 2.1, [guide](https://tenderline.uk/ai-assistant)) |
+| [Iris](https://github.com/JLSteenwyk/iris) | Free MIT pack of 17 scientific visualisation skills that plot data, draw figures and graphical abstracts, and check colour accessibility |
 
 ---
 
