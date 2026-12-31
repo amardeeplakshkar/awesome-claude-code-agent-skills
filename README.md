@@ -23,7 +23,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 - [Planning and Coding Workflow](#planning-and-coding-workflow) - 29 skills that make agents plan, write less code and review their work
 - [Design and Frontend](#design-and-frontend) - 18 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 4 skills for building games and animating characters
-- [Research, Memory and Writing](#research-memory-and-writing) - 24 skills for research, codebase maps, memory and clean prose
+- [Research, Memory and Writing](#research-memory-and-writing) - 25 skills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
 
@@ -137,6 +137,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [prune-my-md](https://github.com/verri0129-png/agent-skills) | Free MIT skill that audits and prunes always-loaded instruction and memory files like CLAUDE.md and AGENTS.md, backing up first and showing a diff before it writes |
 | [Insight Research Skills](https://github.com/CaoGongce02/insight-research-skills) | Free Apache-2.0 pack of 7 academic research skills for Claude Code and Codex - explore findings, design experiments, mock peer review, write papers and answer reviewers |
 | [Google News API](https://github.com/johnisanerd/claude-skill-google-news-api) | Searches Google News by keyword, place and language and returns the articles as JSON - free skill, runs on an Apify account whose free plan covers about 500 searches a month |
+| [Pipeyield Skills](https://github.com/Pipeyield/pipeyield-review) | Free MIT pack of 36 skills for Google Ads and SEO work, including search-term review and negative keywords |
 
 ---
 
