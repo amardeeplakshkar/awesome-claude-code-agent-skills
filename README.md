@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 86 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 87 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-86-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-87-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,7 +13,7 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 86 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 87 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
