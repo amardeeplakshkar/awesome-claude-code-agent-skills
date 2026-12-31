@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 87 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 91 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-87-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-91-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,16 +13,16 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 87 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 91 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
 - [Official and Discovery](#official-and-discovery) - 4 skills from Anthropic and Vercel to start and to find more
-- [Planning and Coding Workflow](#planning-and-coding-workflow) - 29 skills that make agents plan, write less code and review their work
-- [Design and Frontend](#design-and-frontend) - 18 skills for interfaces that look designed, not generated
-- [Game Development](#game-development) - 4 skills for building games and animating characters
+- [Planning and Coding Workflow](#planning-and-coding-workflow) - 31 skills that make agents plan, write less code and review their work
+- [Design and Frontend](#design-and-frontend) - 19 skills for interfaces that look designed, not generated
+- [Game Development](#game-development) - 5 skills for building games and animating characters
 - [Research, Memory and Writing](#research-memory-and-writing) - 25 skills for research, codebase maps, memory and clean prose
 - [Video and Security](#video-and-security) - 7 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
@@ -73,6 +73,8 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [mstack](https://github.com/xiaoming728/mstack) | Free MIT pack of 23 composable skills that take an idea to a merge-ready PR - think, spec, build, verify and ship, for Claude Code, Codex and Cursor |
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Free Apache-2.0 plugin and skills pack connecting Claude Code, Codex, Antigravity and Cursor in shared MCP rooms with code review, voting and OKRs |
 | [Compose Migration Preflight](https://github.com/motsell/compose-migration-preflight) | Free MIT-0 read-only skill that compares two sanitized Docker Compose JSON snapshots before moving a service, renaming a project or splitting a stack to flag volume, mount, port and dependency changes |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | Free Apache-2.0 code review skills and CLI that combine deterministic pipelines with an LLM agent for precise line-level review comments, for Claude Code, Codex and Cursor |
+| [co-op](https://github.com/LeoBernazzoli/co-op) | Free MIT plugin that catches merge conflicts before your coding agent writes them, for teams of two to five on one repo, with a small self-hosted relay |
 ---
 
 ## Design and Frontend
@@ -98,6 +100,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [dopedesign](https://github.com/cheesesocrates/dopedesign) | Free MIT Claude skill that turns one line of intent into a complete website with its own design idea |
 | [Taste Test](https://github.com/dylantarre/taste-test) | Free MIT skill that runs the best design skills for Claude Code side by side on one brief, with blind picking and pinned upstream commits |
 | [Cinematic Scroll](https://github.com/Motionsites-AI/cinematic-scroll) | Free MIT skill that makes coding agents build scroll-driven cinematic websites with 10 motion patterns, for Claude Code, Codex and Cursor |
+| [Dotta Experiments](https://github.com/aimrdy/dotta-experiments) | Free MIT Claude Code skill for hi-bit pixel art: real 3D objects drawn as crisp pixel art in WebGPU and Three.js, with a katana, a disassembling pistol and an F-35 to start from |
 ---
 ## Game Development
 | Skill | What it does |
@@ -106,6 +109,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [SpriteAI.io](https://github.com/spriteai-org/spriteai-skill) | Quote a walk cycle before spending credits and export a Godot 4 sprite animation through MCP |
 | [unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) | Free MIT skill that finds broken GDScript and scene connections in Godot 4 and tests fixes in a copy of your game, for Codex, Claude Code and Cursor |
 | [gamedev](https://github.com/Serion89/gamedev) | Free MIT Claude Code skill that improves how a game looks, moves, sounds and runs, with before-and-after captures and frame times, tested in Godot and Unity |
+| [EasyGame](https://github.com/paipiange2/easygame) | Free MIT agent skill and local visual studio that publishes AI minigames to 18 platforms from 400-plus OpenGame templates, with preview and a confirmation gate before submission |
 
 ---
 
