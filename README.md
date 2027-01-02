@@ -1,11 +1,11 @@
 # 🧩 Awesome Claude Code Agent Skills - Best Agent Skills for AI Coding Agents
 
-> A curated list of 96 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
+> A curated list of 100 of the best Claude Code agent skills and Agent Skills for AI coding agents - Superpowers, Impeccable, Ponytail and more skills for Claude Code, Codex, Cursor and Copilot.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-96-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-100-blue.svg)](#contents)
 
 **Keywords:** `claude code skills` · `agent skills` · `claude skills` · `ai coding agents` · `skills for claude code` · `codex skills` · `cursor skills`
 
@@ -13,18 +13,18 @@
 
 ## Why This List
 
-Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 96 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
+Agent Skills are small instruction packs that teach a coding agent one job well, and they are everywhere right now. This list keeps it simple: 100 skills worth installing first for Claude Code and other AI coding agents, grouped by the job they do, one line each. Read a skill before you install it, because a skill can include scripts your agent will run.
 
 ---
 
 ## Contents
 
-- [Official and Discovery](#official-and-discovery) - 4 skills from Anthropic and Vercel to start and to find more
-- [Planning and Coding Workflow](#planning-and-coding-workflow) - 31 skills that make agents plan, write less code and review their work
-- [Design and Frontend](#design-and-frontend) - 19 skills for interfaces that look designed, not generated
+- [Official and Discovery](#official-and-discovery) - 5 skills from Anthropic and Vercel to start and to find more
+- [Planning and Coding Workflow](#planning-and-coding-workflow) - 32 skills that make agents plan, write less code and review their work
+- [Design and Frontend](#design-and-frontend) - 20 skills for interfaces that look designed, not generated
 - [Game Development](#game-development) - 7 skills for building games and animating characters
 - [Research, Memory and Writing](#research-memory-and-writing) - 27 skills for research, codebase maps, memory and clean prose
-- [Video and Security](#video-and-security) - 8 skills for programmatic video and authorised bug hunting
+- [Video and Security](#video-and-security) - 9 skills for programmatic video and authorised bug hunting
 - [Related Lists](#related-lists) - 10 related awesome lists
 
 ---
@@ -37,6 +37,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Find Skills](https://github.com/vercel-labs/skills) | Vercel Labs skill that searches the skills directory, checks installs and source, and installs only skills you approve |
 | [Skillland](https://skillland.io/) | Scores agent skills with open checks before you install them, with free validate and fix skills |
 | [Google Skills](https://github.com/google/skills) | Official Google Agent Skills repo for Google Cloud, Gemini, GKE, BigQuery and more, free and Apache-2.0 |
+| [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) | Library of 4,098 installable agent skills with a searchable catalog and local discovery, for Claude Code, Codex, Cursor and Gemini CLI |
 
 ---
 
@@ -75,6 +76,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Compose Migration Preflight](https://github.com/motsell/compose-migration-preflight) | Free MIT-0 read-only skill that compares two sanitized Docker Compose JSON snapshots before moving a service, renaming a project or splitting a stack to flag volume, mount, port and dependency changes |
 | [Open Code Review](https://github.com/alibaba/open-code-review) | Free Apache-2.0 code review skills and CLI that combine deterministic pipelines with an LLM agent for precise line-level review comments, for Claude Code, Codex and Cursor |
 | [co-op](https://github.com/LeoBernazzoli/co-op) | Free MIT plugin that catches merge conflicts before your coding agent writes them, for teams of two to five on one repo, with a small self-hosted relay |
+| [Elemental Agent Skills](https://github.com/frankchu91/elemental-agent-skills) | Free MIT pack of 3 skills that keep a project's design principles, measurable goals and evidence-checked research verdicts in one closed loop, for Claude Code and Codex |
 ---
 
 ## Design and Frontend
@@ -101,6 +103,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [Taste Test](https://github.com/dylantarre/taste-test) | Free MIT skill that runs the best design skills for Claude Code side by side on one brief, with blind picking and pinned upstream commits |
 | [Cinematic Scroll](https://github.com/Motionsites-AI/cinematic-scroll) | Free MIT skill that makes coding agents build scroll-driven cinematic websites with 10 motion patterns, for Claude Code, Codex and Cursor |
 | [Dotta Experiments](https://github.com/aimrdy/dotta-experiments) | Free MIT Claude Code skill for hi-bit pixel art: real 3D objects drawn as crisp pixel art in WebGPU and Three.js, with a katana, a disassembling pistol and an F-35 to start from |
+| [illustrate](https://github.com/boraiks/illustrate) | Free MIT agent skill that turns one named machine or body organ into an interactive 3D cutaway page with sourced facts, as a single offline HTML file |
 ---
 ## Game Development
 | Skill | What it does |
@@ -161,6 +164,7 @@ Agent Skills are small instruction packs that teach a coding agent one job well,
 | [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates viral YouTube explainer styles in pure Three.js and Canvas code with no AI video cost, for Claude Code, Codex, Antigravity and Cursor |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally |
 | [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin) | MIT plugin of 11 skills that make videos, pictures, music, voice-overs and 3D from Claude Code with one prepaid MartLLM account - the model price catalog and quotes are free with no account, making files is paid |
+| [Trail of Bits Skills](https://github.com/trailofbits/skills) | Free CC-BY-SA-4.0 skills marketplace from Trail of Bits for security code review, audits, vulnerability detection and verification, for Claude Code and Codex |
 
 ---
 
